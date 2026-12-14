@@ -13,7 +13,8 @@ export default function AboutPage() {
                 <span className="font-bold text-accent-foreground">
                   Wei Rong
                 </span>
-                , a final year Computer Science student at NUS.
+                , a Software Engineer at{" "}
+                <a href="https://www.allium.so/">Allium</a>.
                 <br />
                 <br />I love Software Engineering and other forms of engineering
                 as it allows people to create solutions to problems the world
@@ -32,6 +33,10 @@ export default function AboutPage() {
             <div className="grid gap-1 content-start">
               <h3 className="text-xl font-bold">Experience</h3>
               <ul className="space-y-1 text-muted-foreground">
+                <li>
+                  Software Engineer at{" "}
+                  <a href="https://www.allium.so/">Allium</a>
+                </li>
                 <li>
                   SWE Intern at <a href="https://tokkalabs.com/">Tokka Labs</a>
                 </li>
